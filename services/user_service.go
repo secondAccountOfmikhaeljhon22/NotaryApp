@@ -7,7 +7,7 @@ import (
 	"log"
 	"notarisapp/domain/entities"
 	ports "notarisapp/ports/repo"
-	"notarisapp/services/helper"
+	"notarisapp/util/helper"
 	"strings"
 	"time"
 
@@ -25,7 +25,7 @@ func NewUserService(userPort *ports.UserPort, mailService *helper.MailService, r
 	emailJobs, err := helper.StartEmailWorkerPool(mailService, 3)
 	if err != nil {
 		log.Printf("Failed to start email worker pool: %v", err)
-		emailJobs = make(chan helper.EmailJob) // fallback to a dummy channel
+		emailJobs = make(chan helper.EmailJob)
 	}
 	return &UserService{
 		userPort:    userPort,

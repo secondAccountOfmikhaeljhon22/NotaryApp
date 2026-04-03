@@ -11,7 +11,7 @@ import (
 	"notarisapp/http/controllers"
 	ports "notarisapp/ports/repo"
 	"notarisapp/services"
-	"notarisapp/services/helper"
+	"notarisapp/util/helper"
 )
 
 func main() {
