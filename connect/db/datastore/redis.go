@@ -9,7 +9,7 @@ import (
 func NewRedisClient() *redis.Client {
 
 	rdb := redis.NewClient(&redis.Options{
-		Addr:     "redis-13151.c292.ap-southeast-1-1.ec2.cloud.redislabs.com",
+		Addr:     "redis-13151.c292.ap-southeast-1-1.ec2.cloud.redislabs.com:13151",
 		Username: "default",
 		Password: "1z8yTERTGUedlN8ZByFgHQOzdOjW3lMi",
 		DB:       0,

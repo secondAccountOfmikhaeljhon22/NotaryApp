@@ -1,0 +1,16 @@
+IN CONTROLLER LOGIN IF SERVICE CALL SIGN IN SUCCESS
+add request device name and date in service 
+
+
+SERVICE:
+Switch case type device,
+return the icons or logo device
+IF VALID,
+do it but with Operating System
+
+REPO:
+SAVE data to couchbase with key value
+device:
+os:
+timestamp:  
+
